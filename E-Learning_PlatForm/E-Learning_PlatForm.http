@@ -1,0 +1,6 @@
+@E_Learning_PlatForm_HostAddress = http://localhost:5095
+
+GET {{E_Learning_PlatForm_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
